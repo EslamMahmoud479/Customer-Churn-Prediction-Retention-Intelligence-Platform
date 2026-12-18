@@ -1,0 +1,11 @@
+{
+  "threshold": 0.4512,
+  "test_f1": 0.49527199911002334,
+  "test_precision": 0.3681164213659666,
+  "test_recall": 0.7566281441196465,
+  "test_roc_auc": 0.6722363988255299,
+  "test_rows": 10209,
+  "features": 50,
+  "churn_rate": 0.28817709863845625,
+  "model_name": "HistGradientBoostingClassifier (class-weighted)"
+}
